@@ -21,7 +21,7 @@
 <main id="main">
 <article class="wrap doc guide">
   <h1>The Cadence guide</h1>
-  <p class="meta">For Cadence v0.45.141 on iPhone and iPad</p>
+  <p class="meta">For Cadence v1.0.22 on iPhone and iPad</p>
   <p class="lead-dark">Everything Cadence can do, menu by menu. The same help is inside the app: tap the house button for Home, then Help topics, or tap the search button and type help.</p>
   <p class="noprint"><button type="button" class="pbtn" onclick="window.print()">Download PDF</button> <span class="meta">Choose Save as PDF, or print it.</span></p>
   <div class="toc" role="navigation" aria-label="Contents"><b>Contents</b><ol><li><a href="#start">Getting started</a></li><li><a href="#items">Working with items</a></li><li><a href="#overview">Overview</a></li><li><a href="#req">Requirements</a></li><li><a href="#planning">Planning</a></li><li><a href="#delivery">Delivery</a></li><li><a href="#raid">Risk</a></li></ol></div>
@@ -91,15 +91,15 @@
   </section>
   <section id="planning">
   <h2>Planning</h2>
-  <p class="meta">Timeline, Calendar, Sprints, Backlog, MoSCoW, Insights and Altitude.</p>
+  <p class="meta">Timeline and Map, Calendar, Sprints, Backlog, MoSCoW and Insights.</p>
   <h3 id="critical-path">Critical path</h3>
   <p>On the Timeline, press Highlight critical path to outline in red the chain of linked items that sets the finish date. Link your items with Blocked by first, otherwise there is no chain to show.</p>
   <h3 id="flow-and-friction-colours-bar-borders-and-the-flow-friction-button">Flow and friction colours (bar borders and the Flow / friction button)</h3>
   <p>Every Timeline bar has a thin border showing flow. Green means the work is flowing. Amber, orange and red mean more and more friction. Friction adds up when a task is blocked, stuck in review or test, waiting on a predecessor, bounced back to an earlier status, or past its end date. A parent such as an epic shows the worst colour among its unfinished work. Finished work and milestones have no border. The Flow / friction button next to Highlight critical path colours the whole plan the same way. The Map view uses the same colours around its pills.</p>
   <h3 id="cascade-and-reset-view">Cascade and Reset View</h3>
   <p>On the Timeline, Cascade sorts the rows by start date so the bars step down the screen. Press it again for the order you entered. Reset View goes back to the default weeks view. Pinch, or hold Ctrl or Cmd and scroll, to zoom.</p>
-  <h3 id="map-view-pills-and-filters">Map view (pills and filters)</h3>
-  <p>On Planning, Timeline, the Timeline / Map switch opens the Map, which shows each epic and task as a pill and links them with elastic ropes that you can drag. A pill border shows flow and friction (green to red). Use the filters to show All, Epics or Tasks, to show Open, Closed or Both (closed items are greyed out), and to show one person. The ropes have some slack, so linked pills do not follow each other too closely.</p>
+  <h3 id="map-view-the-plan-as-an-org-chart">Map view (the plan as an org chart)</h3>
+  <p>On Planning, Timeline, the Timeline / Map switch opens the Map: each epic is a column across the top, in date order, with its tasks below it by start date, sub-tasks indented and milestones as diamonds. Tap a card to see what it waits on (orange) and what waits on it (blue), or open it. If you name outcomes (Requirements › Charter), the epics are grouped under the outcome they deliver. Each epic shows how many of its tasks are blocked, and Blocked only dims everything else. Show all links draws every dependency. Pinch to zoom (or use - and +), and Fit puts the whole plan on the screen. Use the buttons to show All, Epics or Tasks, Open, Closed or Both, and one person. On an iPhone held upright the epics stack one under another.</p>
   <h3 id="calendar">Calendar</h3>
   <p>Planning, then Calendar, shows your high-level dates on a month grid or an agenda list: milestones, project start and end, sprints, phases, your own events, and team time off and public holidays. Use the buttons under the month to show or hide each kind. Tap a day to see its items. A milestone in the day list has Mark reached and Move to. A milestone is also marked reached by itself once everything it waits on is done and its date has come; if its date passes first, the Calendar says so and lists them. Tap Add to create a milestone (it also appears on the Timeline) or an event such as a deadline, meeting or release. Tap Edit or Delete on an event. Delete asks twice, and Undo reverses it. Type in the search box to find any date or milestone, then tap its date to jump there.</p>
   <h3 id="sprints">Sprints</h3>
@@ -108,10 +108,8 @@
   <p>On the Sprints screen, tap “Add a sprint goal” under a sprint’s heading and type one line, then press Enter. Esc cancels, and clearing the text removes the goal. The goal appears above the Board for that sprint and in the Complete and Close sprint windows.</p>
   <h3 id="fill-a-sprint-from-the-backlog">Fill a sprint from the backlog</h3>
   <p>On the Sprints screen, press Fill from backlog on an upcoming or active sprint. Cadence works out how much capacity is spare, then suggests backlog items that fit: Must first, then Should, then Could, then items with no priority. Items marked Won’t and items with no estimate are left out. Untick any you do not want and press Move. Undo reverses it.</p>
-  <h3 id="altitude-map">Altitude map</h3>
-  <p>Planning, then Altitude, zooms from business outcomes down to epics, sprints and tasks on one canvas. Tap a card to dive in, or use Zoom in and Zoom out, the slider, or pinch. Tap a step in the path at the top to climb back up. Each card shows how many blocked tasks sit below it; turn on Blocked work only to dim everything else. Tap Outcomes to name your outcomes and choose the epics that deliver each one.</p>
   <h3 id="blue-border-on-the-current-sprint">Blue border on the current sprint</h3>
-  <p>In Altitude (sprint view) and in Retro, the sprint that includes today has a blue border and a Current sprint label, so you can find it quickly.</p>
+  <p>In Retro, the sprint that includes today has a blue border and a Current sprint label, so you can find it quickly.</p>
   </section>
   <section id="delivery">
   <h2>Delivery</h2>
@@ -145,7 +143,7 @@
 </main>
 <footer>
   <div class="foot">
-    <p>© 2026 Cadence · Made in Ontario, Canada</p>
+    <p>© 2026 Cadence</p>
     <p><a href="/guide/">Guide</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/support/">Support</a><a href="mailto:hello@CadencePlanner.ca">hello@CadencePlanner.ca</a></p>
   </div>
 </footer>
