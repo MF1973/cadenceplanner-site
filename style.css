@@ -8,6 +8,7 @@ a{color:var(--accent);text-underline-offset:2px}
 .top{background:var(--hdr);color:#fff}
 .bar{max-width:1040px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+.brand em,.hero h1 em{font-style:normal;font-weight:400;opacity:.75}/* Cadence Planner: Planner lighter, as in the app */
 .brand svg{border-radius:10px;box-shadow:0 0 0 1.5px rgba(255,255,255,.35)}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px;font-size:15px;font-weight:500;opacity:.9}
